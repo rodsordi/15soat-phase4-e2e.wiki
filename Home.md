@@ -14,7 +14,8 @@
 - https://github.com/rodsordi/15soat-phase4-api-exec
 - https://github.com/rodsordi/15soat-phase4-api-billing
 
- ● Link do vídeo de até 15 minutos; 
+## Link do vídeo de até 15 minutos
+https://youtu.be/e34BekN3uAI
 
 ## Diagrama geral da arquitetura
 
